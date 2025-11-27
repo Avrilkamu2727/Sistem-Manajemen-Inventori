@@ -1,0 +1,4 @@
+/* minimal custom styles */
+table.table th, table.table td { vertical-align: middle; }
+.form-actions { display:flex; gap:.5rem; }
+
